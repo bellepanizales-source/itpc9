@@ -1,0 +1,57 @@
+/* Basic Reset for Clean Slate */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Light background for a clean look */
+    color: #333;
+}
+
+/* Header Styling (Logo Area) */
+.header {
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    height: 60px; /* Adjust as needed */
+    display: block; /* Ensures the logo stays on the left */
+}
+
+/* Main Content Styling (Image and Text) */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers the content horizontally */
+    justify-content: center; /* Centers the content vertically (if body has height) */
+    padding: 40px 20px;
+}
+
+.main-image {
+    max-width: 80%; /* Ensures the image is responsive */
+    height: auto;
+    max-height: 500px; /* Max height for a clean presentation */
+    border-radius: 8px; /* Slightly rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+}
+
+/* Text Styling */
+.event-text {
+    margin-top: 25px;
+    font-size: 3em; /* Large and prominent text */
+    font-weight: bold;
+    color: #000000; /* A professional blue, perhaps matching W.I.T. colors */
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+/* Simple mobile responsiveness for smaller screens */
+@media (max-width: 600px) {
+    .event-text {
+        font-size: 2em;
+    }
+    .logo {
+        height: 40px;
+    }
+}
